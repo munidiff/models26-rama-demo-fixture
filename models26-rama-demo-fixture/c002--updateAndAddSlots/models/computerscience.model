@@ -3,7 +3,8 @@
   <timetables xmi:id="tt1" degree="Computer Science" semester="2" course="1">
     <slots xmi:id="slot1" day="MONDAY" start="10:00" duration="2" subject="subject1"/>
     <slots xmi:id="slot2" day="MONDAY" start="12:00" duration="2" subject="subject2"/>
-    <slots xmi:id="slot3" day="TUESDAY" start="10:00" duration="2" subject="subject1"/>
+    <slots xmi:id="slot3" day="TUESDAY" start="10:00" duration="1" subject="subject1"/>
+    <slots xmi:id="slot4" day="TUESDAY" start="11:00" duration="1" subject="subject2"/>
   </timetables>
   <subjects xmi:id="subject1" name="Programming I"/>
   <subjects xmi:id="subject2" name="Databases"/>
