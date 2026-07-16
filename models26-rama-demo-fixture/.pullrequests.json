@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Update slots duration and add new ones",
+    "head": "updateAndAddSlots",
+    "base": "main",
+    "body": "Updates slots duration to two hours and adds a new slot."
+  },
+  {
+    "title": "Add classrooms",
+    "head": "addClassroom",
+    "base": "main",
+    "body": "Adds a new class for classrooms."
+  },
+  {
+    "title": "Delete databases Monday slot",
+    "head": "deleteSlot",
+    "base": "main",
+    "body": "Deletes the Monday slot for the databases subject."
+  }
+]
