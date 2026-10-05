@@ -1,20 +1,20 @@
 [
   {
-    "title": "Update slots duration and add new ones",
+    "title": "Git false positive: Update slots duration and add new ones",
     "head": "updateAndAddSlots",
     "base": "main",
-    "body": "Updates slots duration to two hours and adds a new slot."
+    "body": "- Changes: Updates slots duration to two hours and adds a new slot.\n- Git finds conflicts because the same slot element has been modified in the target branch (i.e. same line in XMI), but the changes of each branch do not affect the same features.\n- An actual model comparison detects the false positive, and RAMA informs of it in its report."
   },
   {
-    "title": "Add classrooms",
+    "title": "Simple addition (2-way comparison): Add classrooms",
     "head": "addClassroom",
     "base": "main",
-    "body": "Adds a new class for classrooms."
+    "body": "- Changes: Adds a new class for classrooms.\n- Simple addition to the metamodel, a graphical report is generated with the new class and its features."
   },
   {
-    "title": "Delete databases Monday slot",
+    "title": "Model conflicts (3-way comparison): Delete databases Monday slot",
     "head": "deleteSlot",
     "base": "main",
-    "body": "Deletes the Monday slot for the databases subject."
+    "body": "- Changes: Deletes the Monday slot for the databases subject.\n- This change conflicts with a parallel modification of the same slot in the target branch, leading to a model conflict that needs to be resolved.\n- RAMA detects the conflict and provides a report where the conflicting differences are depicted side-by-side."
   }
 ]
